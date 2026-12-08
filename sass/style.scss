@@ -83,6 +83,19 @@ img.show {
     margin: 2em 0 2em;
 }
 
+img.show.full {
+    width: 100%;
+}
+
+img.show.half {
+    width: 50%;
+}
+
+img.crop {
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+}
+
 img.rounded {
     border: 2px solid var(--foreground);
     border-radius: 10px;
